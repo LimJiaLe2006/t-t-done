@@ -7,7 +7,6 @@ import '../providers/auth_provider.dart';
 import '../services/firebase_service.dart';
 import '../config/theme.dart';
 import '../models/food_item_model.dart';
-import '../models/meal_model.dart';
 import 'nutrition_success_screen.dart';
 
 enum _CaptureState { capture, result, edit }
